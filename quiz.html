@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="quizPageTitle">Cyber Safety Quiz - CyberGuard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CyberGuard</h1>
+    <p data-translate="tagline">Think • Check • Protect</p>
+    <p data-translate="quizSubtitle">Test Your Cyber Safety Knowledge</p>
+</header>
+
+<nav>
+    <a href="index.html" data-translate="home">Home</a>
+    <a href="safety.html" data-translate="safety">Safety Tips</a>
+    <a href="scams.html" data-translate="scams">Learn Scams</a>
+    <a href="checker.html" data-translate="checker">Message Checker</a>
+    <a href="quiz.html" data-translate="quiz">Quiz</a>
+    <a href="report.html" data-translate="report">Report Cybercrime</a>
+    <a href="about.html" data-translate="about">About Us</a>
+</nav>
+
+<section>
+    <h2 data-translate="quizHeading">Cyber Safety Quiz</h2>
+
+    <p data-translate="quizIntro">
+        Answer 20 questions and become a Cyber Safety Champion!
+    </p>
+
+    <div class="quiz-box">
+
+        <h3 id="levelTitle" class="level-title">Level 1</h3>
+
+        <p id="progressText">Question 1 of 20</p>
+
+        <div class="progress-bar">
+            <div id="progress" class="progress"></div>
+        </div>
+
+        <h3 id="question">Question will appear here</h3>
+
+        <div id="options"></div>
+
+        <button id="submitBtn" onclick="submitAnswer()"
+            data-translate="submitAnswer">
+            Submit Answer
+        </button>
+
+        <div id="feedback" class="feedback" style="display:none;"></div>
+
+        <div>
+            <button id="previousBtn" onclick="previousQuestion()"
+                data-translate="previous">
+                Previous
+            </button>
+
+            <button id="nextBtn" onclick="nextQuestion()"
+                data-translate="nextQuestion">
+                Next Question
+            </button>
+
+            <button id="levelBtn" onclick="nextLevel()"
+                style="display:none;" data-translate="nextLevel">
+                Next Level
+            </button>
+        </div>
+
+        <div id="result" class="result-box" style="display:none;"></div>
+
+    </div>
+</section>
+
+<footer>
+    <p data-translate="footer">CyberGuard | Think • Check • Protect</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

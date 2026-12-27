@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="checkerPageTitle">Message Checker - CyberGuard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CyberGuard</h1>
+    <p data-translate="tagline">Think • Check • Protect</p>
+    <p data-translate="checkerSubtitle">Suspicious Message Checker</p>
+</header>
+
+<nav>
+    <a href="index.html" data-translate="home">Home</a>
+    <a href="safety.html" data-translate="safety">Safety Tips</a>
+    <a href="scams.html" data-translate="scams">Learn Scams</a>
+    <a href="checker.html" data-translate="checker">Message Checker</a>
+    <a href="quiz.html" data-translate="quiz">Quiz</a>
+    <a href="report.html" data-translate="report">Report Cybercrime</a>
+    <a href="about.html" data-translate="about">About Us</a>
+</nav>
+
+<section>
+    <h2 data-translate="checkHeading">Check a Suspicious Message</h2>
+
+    <p data-translate="checkIntro">
+        Received a suspicious SMS, email or WhatsApp message?
+        Paste the message below to check for common scam warning signs.
+    </p>
+
+    <div class="content-box">
+        <h3 data-translate="enterMessage">Enter Your Message</h3>
+
+        <textarea
+            id="message"
+            data-translate-placeholder="messagePlaceholder"
+            placeholder="Paste your suspicious message here...">
+        </textarea>
+
+        <br>
+
+        <button onclick="checkMessage()" data-translate="checkButton">
+            Check Message
+        </button>
+
+        <button onclick="clearMessage()" data-translate="clearButton">
+            Clear
+        </button>
+
+        <div id="result"></div>
+    </div>
+
+    <div class="content-box">
+        <h3 data-translate="exampleTitle">Example of a Suspicious Message</h3>
+
+        <p data-translate="exampleMessage">
+            "Congratulations! You have won ₹50,000.
+            Click this link immediately and enter your bank details
+            to claim your prize."
+        </p>
+
+        <p><b data-translate="warningSigns">Warning signs:</b></p>
+
+        <ul>
+            <li data-translate="warningPrize">Unexpected prize offer.</li>
+            <li data-translate="warningUrgent">Urgent instructions.</li>
+            <li data-translate="warningBank">Request for banking information.</li>
+            <li data-translate="warningLinks">Unknown links.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section>
+    <h2 data-translate="stayAlert">Stay Alert!</h2>
+
+    <p data-translate="checkerDisclaimer">
+        This checker looks for common warning signs.
+        It cannot confirm whether a message is genuine or fraudulent.
+        Always verify through official sources.
+    </p>
+
+    <a href="quiz.html" class="start-btn" data-translate="nextPage">
+        Next Page
+    </a>
+
+    <a href="index.html" class="start-btn" data-translate="backHome">
+        Back to Home
+    </a>
+</section>
+
+<footer>
+    <p data-translate="footer">CyberGuard | Think • Check • Protect</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
